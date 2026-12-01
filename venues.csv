@@ -1,0 +1,101 @@
+venue_id,venue_name,district,category,has_360_preview,is_b2b_partner,b2b_monthly_fee_try
+VEN_001,Bornova Live Hub #1,Bornova,Live Music & Nightlife,1,1,500
+VEN_002,Alsancak Workshop Hub #2,Alsancak,Workshop & Hobby,1,1,500
+VEN_003,Alsancak Cafe Hub #3,Alsancak,Cafe & Art,1,1,500
+VEN_004,Alsancak Live Hub #4,Alsancak,Live Music & Nightlife,1,0,0
+VEN_005,Alsancak Workshop Hub #5,Alsancak,Workshop & Hobby,1,0,0
+VEN_006,Bostanlı Gastronomy Hub #6,Bostanlı,Gastronomy,1,1,500
+VEN_007,Alsancak Cafe Hub #7,Alsancak,Cafe & Art,1,1,500
+VEN_008,Alsancak Cafe Hub #8,Alsancak,Cafe & Art,1,1,500
+VEN_009,Alsancak Gastronomy Hub #9,Alsancak,Gastronomy,0,0,0
+VEN_010,Alsancak Gastronomy Hub #10,Alsancak,Gastronomy,0,0,0
+VEN_011,Alsancak Outdoor Hub #11,Alsancak,Outdoor & Sports,0,1,500
+VEN_012,Alsancak Cafe Hub #12,Alsancak,Cafe & Art,0,0,0
+VEN_013,Bostanlı Theatre Hub #13,Bostanlı,Theatre & Stage,1,1,500
+VEN_014,Bornova Live Hub #14,Bornova,Live Music & Nightlife,1,1,500
+VEN_015,Alsancak Workshop Hub #15,Alsancak,Workshop & Hobby,0,0,0
+VEN_016,Bostanlı Live Hub #16,Bostanlı,Live Music & Nightlife,1,1,500
+VEN_017,Bostanlı Outdoor Hub #17,Bostanlı,Outdoor & Sports,1,1,500
+VEN_018,Alsancak Cafe Hub #18,Alsancak,Cafe & Art,0,0,0
+VEN_019,Alsancak Cafe Hub #19,Alsancak,Cafe & Art,1,0,0
+VEN_020,Bornova Cafe Hub #20,Bornova,Cafe & Art,1,1,500
+VEN_021,Urla Live Hub #21,Urla,Live Music & Nightlife,0,0,0
+VEN_022,Alsancak Workshop Hub #22,Alsancak,Workshop & Hobby,0,0,0
+VEN_023,Alsancak Gastronomy Hub #23,Alsancak,Gastronomy,1,1,500
+VEN_024,Karşıyaka Theatre Hub #24,Karşıyaka,Theatre & Stage,0,0,0
+VEN_025,Bostanlı Live Hub #25,Bostanlı,Live Music & Nightlife,0,1,500
+VEN_026,Alsancak Outdoor Hub #26,Alsancak,Outdoor & Sports,0,0,0
+VEN_027,Karşıyaka Outdoor Hub #27,Karşıyaka,Outdoor & Sports,1,1,500
+VEN_028,Konak Cafe Hub #28,Konak,Cafe & Art,1,1,500
+VEN_029,Bornova Live Hub #29,Bornova,Live Music & Nightlife,0,1,500
+VEN_030,Bornova Outdoor Hub #30,Bornova,Outdoor & Sports,0,0,0
+VEN_031,Alsancak Theatre Hub #31,Alsancak,Theatre & Stage,0,0,0
+VEN_032,Alsancak Workshop Hub #32,Alsancak,Workshop & Hobby,1,1,500
+VEN_033,Bornova Cafe Hub #33,Bornova,Cafe & Art,1,1,500
+VEN_034,Alsancak Workshop Hub #34,Alsancak,Workshop & Hobby,0,0,0
+VEN_035,Bornova Live Hub #35,Bornova,Live Music & Nightlife,1,0,0
+VEN_036,Alaçatı Outdoor Hub #36,Alaçatı,Outdoor & Sports,1,1,500
+VEN_037,Alaçatı Outdoor Hub #37,Alaçatı,Outdoor & Sports,1,0,0
+VEN_038,Alsancak Live Hub #38,Alsancak,Live Music & Nightlife,1,0,0
+VEN_039,Urla Gastronomy Hub #39,Urla,Gastronomy,0,0,0
+VEN_040,Bornova Cafe Hub #40,Bornova,Cafe & Art,0,1,500
+VEN_041,Karşıyaka Theatre Hub #41,Karşıyaka,Theatre & Stage,1,1,500
+VEN_042,Bostanlı Cafe Hub #42,Bostanlı,Cafe & Art,1,0,0
+VEN_043,Alsancak Live Hub #43,Alsancak,Live Music & Nightlife,0,1,500
+VEN_044,Alsancak Cafe Hub #44,Alsancak,Cafe & Art,1,1,500
+VEN_045,Bostanlı Cafe Hub #45,Bostanlı,Cafe & Art,1,1,500
+VEN_046,Bostanlı Live Hub #46,Bostanlı,Live Music & Nightlife,0,0,0
+VEN_047,Konak Workshop Hub #47,Konak,Workshop & Hobby,1,1,500
+VEN_048,Urla Workshop Hub #48,Urla,Workshop & Hobby,0,0,0
+VEN_049,Bostanlı Outdoor Hub #49,Bostanlı,Outdoor & Sports,1,1,500
+VEN_050,Bornova Live Hub #50,Bornova,Live Music & Nightlife,1,0,0
+VEN_051,Alsancak Workshop Hub #51,Alsancak,Workshop & Hobby,1,1,500
+VEN_052,Karşıyaka Live Hub #52,Karşıyaka,Live Music & Nightlife,0,1,500
+VEN_053,Karşıyaka Outdoor Hub #53,Karşıyaka,Outdoor & Sports,1,1,500
+VEN_054,Alaçatı Live Hub #54,Alaçatı,Live Music & Nightlife,1,1,500
+VEN_055,Karşıyaka Theatre Hub #55,Karşıyaka,Theatre & Stage,0,0,0
+VEN_056,Alsancak Outdoor Hub #56,Alsancak,Outdoor & Sports,1,1,500
+VEN_057,Alsancak Workshop Hub #57,Alsancak,Workshop & Hobby,1,1,500
+VEN_058,Bornova Cafe Hub #58,Bornova,Cafe & Art,1,1,500
+VEN_059,Karşıyaka Live Hub #59,Karşıyaka,Live Music & Nightlife,0,1,500
+VEN_060,Alsancak Cafe Hub #60,Alsancak,Cafe & Art,1,1,500
+VEN_061,Alsancak Gastronomy Hub #61,Alsancak,Gastronomy,1,1,500
+VEN_062,Konak Theatre Hub #62,Konak,Theatre & Stage,1,1,500
+VEN_063,Alsancak Live Hub #63,Alsancak,Live Music & Nightlife,1,1,500
+VEN_064,Bostanlı Workshop Hub #64,Bostanlı,Workshop & Hobby,0,1,500
+VEN_065,Urla Outdoor Hub #65,Urla,Outdoor & Sports,0,1,500
+VEN_066,Alsancak Workshop Hub #66,Alsancak,Workshop & Hobby,0,0,0
+VEN_067,Alsancak Live Hub #67,Alsancak,Live Music & Nightlife,0,1,500
+VEN_068,Konak Live Hub #68,Konak,Live Music & Nightlife,0,0,0
+VEN_069,Urla Cafe Hub #69,Urla,Cafe & Art,1,1,500
+VEN_070,Alaçatı Gastronomy Hub #70,Alaçatı,Gastronomy,0,0,0
+VEN_071,Bostanlı Workshop Hub #71,Bostanlı,Workshop & Hobby,1,1,500
+VEN_072,Alsancak Workshop Hub #72,Alsancak,Workshop & Hobby,1,1,500
+VEN_073,Urla Theatre Hub #73,Urla,Theatre & Stage,0,0,0
+VEN_074,Bornova Workshop Hub #74,Bornova,Workshop & Hobby,1,1,500
+VEN_075,Alsancak Gastronomy Hub #75,Alsancak,Gastronomy,0,0,0
+VEN_076,Konak Cafe Hub #76,Konak,Cafe & Art,1,1,500
+VEN_077,Alsancak Live Hub #77,Alsancak,Live Music & Nightlife,1,1,500
+VEN_078,Bostanlı Theatre Hub #78,Bostanlı,Theatre & Stage,1,1,500
+VEN_079,Alsancak Cafe Hub #79,Alsancak,Cafe & Art,0,0,0
+VEN_080,Bostanlı Live Hub #80,Bostanlı,Live Music & Nightlife,0,0,0
+VEN_081,Bostanlı Cafe Hub #81,Bostanlı,Cafe & Art,1,1,500
+VEN_082,Bornova Live Hub #82,Bornova,Live Music & Nightlife,1,1,500
+VEN_083,Urla Workshop Hub #83,Urla,Workshop & Hobby,1,1,500
+VEN_084,Karşıyaka Gastronomy Hub #84,Karşıyaka,Gastronomy,1,1,500
+VEN_085,Alsancak Theatre Hub #85,Alsancak,Theatre & Stage,0,0,0
+VEN_086,Alsancak Theatre Hub #86,Alsancak,Theatre & Stage,0,1,500
+VEN_087,Alsancak Live Hub #87,Alsancak,Live Music & Nightlife,1,1,500
+VEN_088,Alsancak Cafe Hub #88,Alsancak,Cafe & Art,0,1,500
+VEN_089,Urla Live Hub #89,Urla,Live Music & Nightlife,0,1,500
+VEN_090,Urla Gastronomy Hub #90,Urla,Gastronomy,1,1,500
+VEN_091,Konak Cafe Hub #91,Konak,Cafe & Art,0,0,0
+VEN_092,Bostanlı Workshop Hub #92,Bostanlı,Workshop & Hobby,0,1,500
+VEN_093,Bostanlı Outdoor Hub #93,Bostanlı,Outdoor & Sports,1,1,500
+VEN_094,Bornova Cafe Hub #94,Bornova,Cafe & Art,1,1,500
+VEN_095,Alsancak Cafe Hub #95,Alsancak,Cafe & Art,1,1,500
+VEN_096,Urla Theatre Hub #96,Urla,Theatre & Stage,0,0,0
+VEN_097,Alaçatı Theatre Hub #97,Alaçatı,Theatre & Stage,0,0,0
+VEN_098,Bostanlı Cafe Hub #98,Bostanlı,Cafe & Art,0,1,500
+VEN_099,Konak Workshop Hub #99,Konak,Workshop & Hobby,1,1,500
+VEN_100,Bornova Theatre Hub #100,Bornova,Theatre & Stage,1,1,500

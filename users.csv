@@ -1,0 +1,1201 @@
+user_id,segment,age_group,signup_date,is_premium,preferred_mood
+USR_0001,University Student,18-24,2026-05-06,0,Social & Vibrant
+USR_0002,Tourist,18-24,2026-11-01,1,Relaxed
+USR_0003,Local Resident,18-24,2026-10-21,0,Social & Vibrant
+USR_0004,Young Professional,25-29,2026-03-05,0,Social & Vibrant
+USR_0005,University Student,18-24,2026-11-21,0,Cultural
+USR_0006,University Student,18-24,2026-06-25,0,Relaxed
+USR_0007,University Student,18-24,2026-04-26,0,Relaxed
+USR_0008,Local Resident,25-29,2026-07-23,0,Energetic
+USR_0009,Young Professional,25-29,2026-11-17,1,Energetic
+USR_0010,Local Resident,35+,2026-01-31,0,Social & Vibrant
+USR_0011,University Student,18-24,2026-04-23,0,Cultural
+USR_0012,Tourist,25-29,2026-11-21,0,Social & Vibrant
+USR_0013,Local Resident,18-24,2026-03-08,0,Cultural
+USR_0014,University Student,18-24,2026-03-16,0,Cultural
+USR_0015,University Student,18-24,2026-02-14,0,Energetic
+USR_0016,University Student,18-24,2026-09-17,0,Energetic
+USR_0017,University Student,18-24,2026-06-03,0,Social & Vibrant
+USR_0018,Young Professional,30-34,2026-06-04,0,Relaxed
+USR_0019,Young Professional,30-34,2026-08-22,0,Energetic
+USR_0020,University Student,18-24,2026-02-20,0,Relaxed
+USR_0021,Young Professional,35+,2026-11-02,0,Cultural
+USR_0022,University Student,18-24,2026-09-19,1,Relaxed
+USR_0023,University Student,18-24,2026-11-11,0,Social & Vibrant
+USR_0024,University Student,25-29,2026-05-05,0,Social & Vibrant
+USR_0025,Young Professional,25-29,2026-09-02,0,Relaxed
+USR_0026,Local Resident,30-34,2026-01-30,0,Energetic
+USR_0027,University Student,18-24,2026-05-02,0,Energetic
+USR_0028,Young Professional,25-29,2026-05-05,0,Energetic
+USR_0029,Young Professional,35+,2026-02-06,0,Cultural
+USR_0030,University Student,18-24,2026-06-19,1,Curious
+USR_0031,Young Professional,30-34,2026-05-04,0,Cultural
+USR_0032,University Student,18-24,2026-02-04,0,Social & Vibrant
+USR_0033,University Student,18-24,2026-03-28,0,Cultural
+USR_0034,Tourist,18-24,2026-05-14,0,Social & Vibrant
+USR_0035,Tourist,30-34,2026-07-15,0,Social & Vibrant
+USR_0036,Local Resident,25-29,2026-10-01,0,Energetic
+USR_0037,University Student,18-24,2026-07-20,0,Relaxed
+USR_0038,University Student,18-24,2026-10-12,0,Social & Vibrant
+USR_0039,Young Professional,35+,2026-03-18,1,Social & Vibrant
+USR_0040,Young Professional,25-29,2026-02-28,0,Social & Vibrant
+USR_0041,University Student,18-24,2026-05-06,0,Curious
+USR_0042,Young Professional,30-34,2026-04-19,0,Social & Vibrant
+USR_0043,University Student,18-24,2026-08-12,0,Social & Vibrant
+USR_0044,Tourist,30-34,2026-10-05,0,Relaxed
+USR_0045,University Student,18-24,2026-03-09,0,Relaxed
+USR_0046,Young Professional,30-34,2026-03-10,1,Curious
+USR_0047,University Student,18-24,2026-06-14,0,Social & Vibrant
+USR_0048,Young Professional,25-29,2026-11-01,0,Relaxed
+USR_0049,Young Professional,35+,2026-06-11,0,Energetic
+USR_0050,University Student,18-24,2026-11-05,0,Curious
+USR_0051,Tourist,30-34,2026-02-11,0,Energetic
+USR_0052,Local Resident,25-29,2026-04-19,0,Cultural
+USR_0053,Tourist,18-24,2026-02-20,0,Social & Vibrant
+USR_0054,Tourist,18-24,2026-09-07,1,Relaxed
+USR_0055,Young Professional,30-34,2026-01-21,1,Relaxed
+USR_0056,Tourist,25-29,2026-10-27,0,Curious
+USR_0057,University Student,18-24,2026-05-19,0,Social & Vibrant
+USR_0058,University Student,18-24,2026-11-20,0,Social & Vibrant
+USR_0059,University Student,18-24,2026-04-02,0,Relaxed
+USR_0060,University Student,18-24,2026-10-07,0,Social & Vibrant
+USR_0061,University Student,18-24,2026-05-05,0,Social & Vibrant
+USR_0062,University Student,18-24,2026-04-21,0,Curious
+USR_0063,Local Resident,25-29,2026-05-19,0,Relaxed
+USR_0064,University Student,18-24,2026-09-30,0,Energetic
+USR_0065,University Student,18-24,2026-04-09,1,Cultural
+USR_0066,Young Professional,25-29,2026-09-09,0,Relaxed
+USR_0067,University Student,18-24,2026-04-14,0,Social & Vibrant
+USR_0068,Local Resident,25-29,2026-08-02,0,Social & Vibrant
+USR_0069,University Student,18-24,2026-09-06,0,Relaxed
+USR_0070,Tourist,25-29,2026-06-01,1,Energetic
+USR_0071,Local Resident,30-34,2026-09-07,0,Relaxed
+USR_0072,University Student,18-24,2026-10-02,0,Social & Vibrant
+USR_0073,University Student,18-24,2026-06-14,0,Relaxed
+USR_0074,Local Resident,18-24,2026-01-08,0,Curious
+USR_0075,Local Resident,25-29,2026-10-11,0,Cultural
+USR_0076,Local Resident,18-24,2026-01-05,0,Cultural
+USR_0077,Local Resident,18-24,2026-05-25,0,Cultural
+USR_0078,University Student,25-29,2026-04-11,0,Relaxed
+USR_0079,University Student,18-24,2026-06-13,0,Cultural
+USR_0080,University Student,18-24,2026-05-27,1,Social & Vibrant
+USR_0081,Local Resident,30-34,2026-03-05,0,Energetic
+USR_0082,Young Professional,30-34,2026-04-01,0,Energetic
+USR_0083,University Student,18-24,2026-04-27,0,Social & Vibrant
+USR_0084,University Student,18-24,2026-09-24,0,Cultural
+USR_0085,University Student,18-24,2026-11-06,0,Curious
+USR_0086,University Student,18-24,2026-06-22,0,Social & Vibrant
+USR_0087,Local Resident,18-24,2026-02-16,0,Cultural
+USR_0088,Young Professional,25-29,2026-05-20,0,Social & Vibrant
+USR_0089,Tourist,18-24,2026-09-03,1,Energetic
+USR_0090,Young Professional,25-29,2026-05-29,1,Relaxed
+USR_0091,University Student,18-24,2026-09-03,0,Energetic
+USR_0092,Local Resident,18-24,2026-01-05,1,Curious
+USR_0093,Local Resident,25-29,2026-07-03,1,Cultural
+USR_0094,Young Professional,30-34,2026-01-20,0,Cultural
+USR_0095,Local Resident,30-34,2026-02-15,0,Social & Vibrant
+USR_0096,Young Professional,25-29,2026-01-12,1,Curious
+USR_0097,Young Professional,25-29,2026-03-11,1,Social & Vibrant
+USR_0098,Young Professional,25-29,2026-01-17,0,Cultural
+USR_0099,University Student,18-24,2026-05-27,1,Relaxed
+USR_0100,University Student,18-24,2026-06-03,0,Social & Vibrant
+USR_0101,University Student,18-24,2026-10-31,0,Energetic
+USR_0102,Young Professional,35+,2026-04-18,0,Social & Vibrant
+USR_0103,University Student,18-24,2026-08-24,0,Social & Vibrant
+USR_0104,Young Professional,25-29,2026-11-04,1,Relaxed
+USR_0105,Tourist,30-34,2026-03-11,0,Social & Vibrant
+USR_0106,University Student,18-24,2026-07-02,0,Social & Vibrant
+USR_0107,University Student,18-24,2026-09-07,0,Social & Vibrant
+USR_0108,Local Resident,30-34,2026-08-16,1,Relaxed
+USR_0109,University Student,18-24,2026-04-12,0,Social & Vibrant
+USR_0110,University Student,18-24,2026-03-16,0,Energetic
+USR_0111,University Student,18-24,2026-08-04,0,Social & Vibrant
+USR_0112,University Student,25-29,2026-07-22,0,Curious
+USR_0113,Tourist,25-29,2026-07-11,0,Cultural
+USR_0114,Local Resident,30-34,2026-09-06,0,Social & Vibrant
+USR_0115,Young Professional,25-29,2026-08-30,0,Cultural
+USR_0116,Local Resident,30-34,2026-06-28,0,Cultural
+USR_0117,Local Resident,25-29,2026-08-07,0,Curious
+USR_0118,University Student,18-24,2026-03-23,0,Energetic
+USR_0119,Tourist,18-24,2026-04-02,0,Social & Vibrant
+USR_0120,Young Professional,25-29,2026-06-24,0,Energetic
+USR_0121,Local Resident,18-24,2026-08-27,0,Energetic
+USR_0122,Tourist,18-24,2026-09-17,0,Energetic
+USR_0123,University Student,18-24,2026-06-12,0,Relaxed
+USR_0124,University Student,18-24,2026-02-17,0,Cultural
+USR_0125,University Student,25-29,2026-11-25,0,Curious
+USR_0126,Young Professional,25-29,2026-11-24,0,Social & Vibrant
+USR_0127,Local Resident,18-24,2026-04-26,1,Social & Vibrant
+USR_0128,Local Resident,30-34,2026-08-13,0,Social & Vibrant
+USR_0129,University Student,18-24,2026-11-24,0,Cultural
+USR_0130,Young Professional,25-29,2026-05-27,1,Energetic
+USR_0131,University Student,18-24,2026-03-04,0,Energetic
+USR_0132,University Student,18-24,2026-10-21,0,Relaxed
+USR_0133,University Student,18-24,2026-11-19,1,Energetic
+USR_0134,University Student,25-29,2026-11-21,0,Relaxed
+USR_0135,Tourist,35+,2026-01-13,0,Relaxed
+USR_0136,University Student,18-24,2026-07-08,0,Cultural
+USR_0137,Young Professional,25-29,2026-10-14,0,Curious
+USR_0138,Local Resident,30-34,2026-07-27,0,Curious
+USR_0139,University Student,18-24,2026-04-24,1,Curious
+USR_0140,Tourist,18-24,2026-01-22,0,Relaxed
+USR_0141,Tourist,25-29,2026-08-02,0,Relaxed
+USR_0142,University Student,18-24,2026-06-20,0,Energetic
+USR_0143,Young Professional,30-34,2026-11-19,1,Curious
+USR_0144,University Student,18-24,2026-02-23,0,Social & Vibrant
+USR_0145,University Student,18-24,2026-10-25,1,Relaxed
+USR_0146,University Student,18-24,2026-11-16,1,Social & Vibrant
+USR_0147,Young Professional,25-29,2026-05-06,0,Energetic
+USR_0148,Young Professional,25-29,2026-10-04,0,Relaxed
+USR_0149,University Student,25-29,2026-07-23,0,Relaxed
+USR_0150,University Student,18-24,2026-07-13,0,Social & Vibrant
+USR_0151,Tourist,35+,2026-06-18,0,Relaxed
+USR_0152,University Student,18-24,2026-06-01,0,Cultural
+USR_0153,University Student,18-24,2026-02-04,0,Social & Vibrant
+USR_0154,Young Professional,30-34,2026-07-03,0,Energetic
+USR_0155,Tourist,25-29,2026-10-13,0,Energetic
+USR_0156,University Student,18-24,2026-02-26,0,Cultural
+USR_0157,Young Professional,35+,2026-08-10,1,Social & Vibrant
+USR_0158,Local Resident,25-29,2026-10-30,0,Curious
+USR_0159,University Student,18-24,2026-06-12,1,Energetic
+USR_0160,Local Resident,25-29,2026-01-19,0,Curious
+USR_0161,University Student,25-29,2026-09-21,0,Curious
+USR_0162,Young Professional,25-29,2026-10-09,1,Social & Vibrant
+USR_0163,Young Professional,30-34,2026-04-23,1,Social & Vibrant
+USR_0164,Young Professional,30-34,2026-11-23,0,Social & Vibrant
+USR_0165,University Student,18-24,2026-01-30,0,Relaxed
+USR_0166,Local Resident,18-24,2026-05-15,0,Social & Vibrant
+USR_0167,University Student,18-24,2026-03-08,0,Social & Vibrant
+USR_0168,University Student,25-29,2026-03-06,0,Relaxed
+USR_0169,University Student,18-24,2026-10-19,0,Social & Vibrant
+USR_0170,Young Professional,25-29,2026-01-25,0,Social & Vibrant
+USR_0171,Young Professional,35+,2026-02-06,0,Relaxed
+USR_0172,University Student,18-24,2026-01-01,0,Social & Vibrant
+USR_0173,Young Professional,30-34,2026-02-06,0,Relaxed
+USR_0174,University Student,18-24,2026-05-21,0,Relaxed
+USR_0175,Young Professional,25-29,2026-08-20,1,Relaxed
+USR_0176,University Student,18-24,2026-05-16,1,Cultural
+USR_0177,Young Professional,25-29,2026-07-07,1,Relaxed
+USR_0178,University Student,18-24,2026-05-08,0,Relaxed
+USR_0179,Tourist,25-29,2026-07-20,0,Relaxed
+USR_0180,University Student,18-24,2026-05-07,0,Cultural
+USR_0181,University Student,18-24,2026-09-14,0,Curious
+USR_0182,University Student,18-24,2026-06-13,0,Cultural
+USR_0183,Tourist,35+,2026-02-04,1,Energetic
+USR_0184,Local Resident,25-29,2026-07-13,0,Social & Vibrant
+USR_0185,University Student,18-24,2026-07-10,0,Social & Vibrant
+USR_0186,Young Professional,25-29,2026-04-14,0,Social & Vibrant
+USR_0187,Local Resident,30-34,2026-01-23,0,Curious
+USR_0188,Young Professional,25-29,2026-09-22,0,Energetic
+USR_0189,Young Professional,35+,2026-10-17,1,Cultural
+USR_0190,University Student,18-24,2026-09-17,0,Relaxed
+USR_0191,University Student,18-24,2026-03-16,0,Cultural
+USR_0192,Tourist,18-24,2026-03-13,0,Social & Vibrant
+USR_0193,Tourist,18-24,2026-09-16,1,Social & Vibrant
+USR_0194,Young Professional,25-29,2026-07-07,0,Relaxed
+USR_0195,University Student,18-24,2026-06-22,1,Energetic
+USR_0196,University Student,18-24,2026-10-17,0,Relaxed
+USR_0197,Local Resident,25-29,2026-02-14,1,Cultural
+USR_0198,Tourist,18-24,2026-03-02,0,Social & Vibrant
+USR_0199,Tourist,30-34,2026-03-24,0,Energetic
+USR_0200,Local Resident,30-34,2026-05-03,0,Relaxed
+USR_0201,Young Professional,25-29,2026-01-16,1,Social & Vibrant
+USR_0202,University Student,18-24,2026-03-07,1,Cultural
+USR_0203,University Student,18-24,2026-05-25,1,Cultural
+USR_0204,Tourist,30-34,2026-06-11,1,Cultural
+USR_0205,Young Professional,30-34,2026-08-22,1,Cultural
+USR_0206,University Student,18-24,2026-05-24,0,Cultural
+USR_0207,University Student,18-24,2026-07-07,1,Social & Vibrant
+USR_0208,Young Professional,30-34,2026-11-18,1,Energetic
+USR_0209,University Student,18-24,2026-01-13,0,Relaxed
+USR_0210,University Student,18-24,2026-07-03,0,Social & Vibrant
+USR_0211,Young Professional,25-29,2026-04-21,0,Social & Vibrant
+USR_0212,Young Professional,25-29,2026-10-17,1,Cultural
+USR_0213,Young Professional,25-29,2026-10-22,0,Energetic
+USR_0214,University Student,18-24,2026-08-03,1,Social & Vibrant
+USR_0215,Local Resident,25-29,2026-04-30,0,Cultural
+USR_0216,University Student,25-29,2026-02-24,0,Curious
+USR_0217,University Student,18-24,2026-01-27,1,Social & Vibrant
+USR_0218,Local Resident,18-24,2026-04-28,0,Social & Vibrant
+USR_0219,Young Professional,25-29,2026-08-09,1,Cultural
+USR_0220,Local Resident,35+,2026-08-19,1,Social & Vibrant
+USR_0221,Young Professional,25-29,2026-02-22,0,Energetic
+USR_0222,Young Professional,25-29,2026-10-22,0,Social & Vibrant
+USR_0223,University Student,18-24,2026-11-17,0,Relaxed
+USR_0224,University Student,18-24,2026-08-21,1,Cultural
+USR_0225,University Student,25-29,2026-06-07,0,Energetic
+USR_0226,University Student,25-29,2026-09-26,0,Cultural
+USR_0227,Tourist,18-24,2026-01-21,0,Cultural
+USR_0228,University Student,25-29,2026-02-22,0,Cultural
+USR_0229,Tourist,30-34,2026-10-02,1,Energetic
+USR_0230,Young Professional,30-34,2026-11-09,1,Social & Vibrant
+USR_0231,Local Resident,25-29,2026-10-08,0,Relaxed
+USR_0232,Young Professional,25-29,2026-08-02,0,Social & Vibrant
+USR_0233,Young Professional,25-29,2026-01-31,0,Cultural
+USR_0234,Young Professional,30-34,2026-07-02,0,Relaxed
+USR_0235,University Student,18-24,2026-01-23,0,Energetic
+USR_0236,Local Resident,18-24,2026-02-01,0,Social & Vibrant
+USR_0237,University Student,18-24,2026-03-15,0,Cultural
+USR_0238,University Student,18-24,2026-01-10,1,Curious
+USR_0239,Young Professional,25-29,2026-02-23,0,Relaxed
+USR_0240,University Student,18-24,2026-02-21,0,Cultural
+USR_0241,Tourist,35+,2026-05-28,0,Social & Vibrant
+USR_0242,Tourist,18-24,2026-06-09,0,Relaxed
+USR_0243,Tourist,30-34,2026-01-14,0,Cultural
+USR_0244,University Student,18-24,2026-06-27,1,Relaxed
+USR_0245,University Student,18-24,2026-02-22,1,Curious
+USR_0246,Tourist,18-24,2026-01-22,0,Social & Vibrant
+USR_0247,Young Professional,30-34,2026-01-30,0,Social & Vibrant
+USR_0248,Tourist,30-34,2026-07-10,0,Curious
+USR_0249,Tourist,35+,2026-09-17,1,Social & Vibrant
+USR_0250,Local Resident,30-34,2026-07-24,0,Curious
+USR_0251,University Student,18-24,2026-02-28,0,Curious
+USR_0252,University Student,18-24,2026-09-21,0,Social & Vibrant
+USR_0253,Local Resident,35+,2026-01-12,0,Relaxed
+USR_0254,University Student,18-24,2026-04-29,0,Social & Vibrant
+USR_0255,University Student,18-24,2026-10-17,0,Relaxed
+USR_0256,Young Professional,35+,2026-09-05,1,Social & Vibrant
+USR_0257,Tourist,30-34,2026-05-07,0,Social & Vibrant
+USR_0258,Young Professional,30-34,2026-03-16,1,Relaxed
+USR_0259,Young Professional,25-29,2026-07-23,0,Relaxed
+USR_0260,University Student,18-24,2026-02-18,0,Curious
+USR_0261,Young Professional,25-29,2026-03-20,0,Cultural
+USR_0262,Tourist,30-34,2026-08-29,0,Cultural
+USR_0263,University Student,18-24,2026-06-03,0,Relaxed
+USR_0264,Young Professional,30-34,2026-10-01,0,Cultural
+USR_0265,Local Resident,35+,2026-04-06,0,Relaxed
+USR_0266,Local Resident,18-24,2026-08-02,0,Energetic
+USR_0267,Young Professional,35+,2026-10-21,0,Curious
+USR_0268,Local Resident,25-29,2026-07-28,0,Relaxed
+USR_0269,University Student,18-24,2026-03-29,0,Energetic
+USR_0270,University Student,18-24,2026-11-02,0,Cultural
+USR_0271,Local Resident,25-29,2026-09-21,0,Curious
+USR_0272,Local Resident,30-34,2026-11-21,0,Energetic
+USR_0273,Local Resident,35+,2026-11-16,0,Social & Vibrant
+USR_0274,Tourist,25-29,2026-06-06,1,Relaxed
+USR_0275,Young Professional,25-29,2026-06-05,0,Social & Vibrant
+USR_0276,Young Professional,30-34,2026-05-19,1,Cultural
+USR_0277,Local Resident,30-34,2026-05-01,0,Social & Vibrant
+USR_0278,Young Professional,30-34,2026-03-06,0,Cultural
+USR_0279,Local Resident,30-34,2026-04-17,0,Social & Vibrant
+USR_0280,Local Resident,25-29,2026-05-27,0,Social & Vibrant
+USR_0281,Tourist,30-34,2026-05-17,0,Relaxed
+USR_0282,University Student,18-24,2026-06-11,0,Cultural
+USR_0283,University Student,18-24,2026-04-10,0,Social & Vibrant
+USR_0284,University Student,18-24,2026-11-03,0,Relaxed
+USR_0285,Young Professional,25-29,2026-05-21,0,Relaxed
+USR_0286,University Student,18-24,2026-03-24,0,Social & Vibrant
+USR_0287,Young Professional,25-29,2026-06-26,0,Social & Vibrant
+USR_0288,Young Professional,30-34,2026-07-17,0,Cultural
+USR_0289,University Student,18-24,2026-04-22,0,Relaxed
+USR_0290,Young Professional,25-29,2026-02-25,0,Social & Vibrant
+USR_0291,University Student,18-24,2026-06-28,0,Cultural
+USR_0292,University Student,18-24,2026-07-05,0,Curious
+USR_0293,Local Resident,18-24,2026-08-06,0,Energetic
+USR_0294,University Student,18-24,2026-11-12,1,Relaxed
+USR_0295,University Student,18-24,2026-08-05,0,Cultural
+USR_0296,Young Professional,30-34,2026-04-30,0,Curious
+USR_0297,Local Resident,30-34,2026-06-24,0,Cultural
+USR_0298,University Student,18-24,2026-01-23,0,Relaxed
+USR_0299,Young Professional,25-29,2026-08-01,0,Energetic
+USR_0300,University Student,18-24,2026-08-23,0,Energetic
+USR_0301,University Student,18-24,2026-01-13,0,Social & Vibrant
+USR_0302,Young Professional,25-29,2026-04-11,1,Relaxed
+USR_0303,Young Professional,25-29,2026-01-24,0,Cultural
+USR_0304,Young Professional,25-29,2026-01-11,1,Energetic
+USR_0305,Local Resident,25-29,2026-09-30,0,Relaxed
+USR_0306,Tourist,25-29,2026-10-08,0,Energetic
+USR_0307,Young Professional,30-34,2026-04-04,1,Social & Vibrant
+USR_0308,University Student,18-24,2026-07-20,0,Relaxed
+USR_0309,Local Resident,30-34,2026-01-21,0,Cultural
+USR_0310,University Student,18-24,2026-07-30,0,Social & Vibrant
+USR_0311,Young Professional,30-34,2026-05-20,0,Social & Vibrant
+USR_0312,University Student,18-24,2026-10-20,0,Curious
+USR_0313,University Student,25-29,2026-10-25,0,Social & Vibrant
+USR_0314,Tourist,18-24,2026-04-11,0,Social & Vibrant
+USR_0315,Local Resident,18-24,2026-10-31,0,Curious
+USR_0316,Young Professional,25-29,2026-01-28,1,Cultural
+USR_0317,University Student,18-24,2026-02-10,0,Energetic
+USR_0318,University Student,25-29,2026-10-30,0,Cultural
+USR_0319,University Student,18-24,2026-05-26,0,Social & Vibrant
+USR_0320,University Student,25-29,2026-09-13,0,Energetic
+USR_0321,Young Professional,25-29,2026-08-15,0,Relaxed
+USR_0322,Local Resident,35+,2026-08-24,0,Cultural
+USR_0323,Young Professional,25-29,2026-01-13,0,Relaxed
+USR_0324,University Student,18-24,2026-07-29,0,Energetic
+USR_0325,Tourist,25-29,2026-08-17,0,Relaxed
+USR_0326,Local Resident,25-29,2026-04-10,0,Relaxed
+USR_0327,Young Professional,25-29,2026-01-31,0,Cultural
+USR_0328,Young Professional,25-29,2026-01-16,0,Energetic
+USR_0329,University Student,18-24,2026-05-17,1,Energetic
+USR_0330,University Student,18-24,2026-11-25,0,Relaxed
+USR_0331,University Student,18-24,2026-06-15,1,Relaxed
+USR_0332,Local Resident,30-34,2026-11-06,0,Cultural
+USR_0333,University Student,18-24,2026-04-10,0,Cultural
+USR_0334,University Student,18-24,2026-04-19,0,Energetic
+USR_0335,University Student,18-24,2026-06-22,1,Curious
+USR_0336,University Student,18-24,2026-08-25,0,Cultural
+USR_0337,Local Resident,18-24,2026-06-11,0,Energetic
+USR_0338,Local Resident,30-34,2026-08-04,0,Energetic
+USR_0339,Young Professional,25-29,2026-09-21,0,Curious
+USR_0340,University Student,18-24,2026-09-20,0,Energetic
+USR_0341,Young Professional,30-34,2026-10-19,0,Cultural
+USR_0342,Young Professional,25-29,2026-10-01,0,Energetic
+USR_0343,University Student,18-24,2026-01-03,1,Energetic
+USR_0344,Young Professional,25-29,2026-01-28,1,Social & Vibrant
+USR_0345,University Student,25-29,2026-11-22,0,Relaxed
+USR_0346,Young Professional,25-29,2026-05-29,0,Curious
+USR_0347,Young Professional,30-34,2026-01-28,0,Energetic
+USR_0348,University Student,18-24,2026-11-06,1,Energetic
+USR_0349,University Student,18-24,2026-03-06,0,Curious
+USR_0350,Young Professional,30-34,2026-01-21,0,Energetic
+USR_0351,Young Professional,35+,2026-09-09,0,Relaxed
+USR_0352,Local Resident,30-34,2026-08-23,0,Cultural
+USR_0353,Young Professional,30-34,2026-08-15,1,Energetic
+USR_0354,University Student,25-29,2026-01-13,0,Social & Vibrant
+USR_0355,University Student,18-24,2026-11-09,0,Relaxed
+USR_0356,Young Professional,25-29,2026-02-18,1,Relaxed
+USR_0357,University Student,18-24,2026-04-28,0,Relaxed
+USR_0358,Young Professional,25-29,2026-02-23,0,Relaxed
+USR_0359,Tourist,30-34,2026-05-18,0,Relaxed
+USR_0360,Young Professional,35+,2026-02-22,0,Social & Vibrant
+USR_0361,University Student,18-24,2026-02-13,0,Relaxed
+USR_0362,Young Professional,25-29,2026-10-30,1,Social & Vibrant
+USR_0363,Young Professional,30-34,2026-02-22,0,Energetic
+USR_0364,Young Professional,25-29,2026-03-15,0,Cultural
+USR_0365,Tourist,30-34,2026-02-15,1,Cultural
+USR_0366,University Student,18-24,2026-01-13,0,Relaxed
+USR_0367,Tourist,30-34,2026-06-14,0,Social & Vibrant
+USR_0368,Tourist,18-24,2026-04-12,0,Social & Vibrant
+USR_0369,University Student,18-24,2026-10-07,0,Energetic
+USR_0370,University Student,18-24,2026-09-15,0,Social & Vibrant
+USR_0371,University Student,18-24,2026-05-18,1,Energetic
+USR_0372,University Student,18-24,2026-06-12,0,Social & Vibrant
+USR_0373,University Student,18-24,2026-04-21,0,Cultural
+USR_0374,Young Professional,30-34,2026-04-12,0,Relaxed
+USR_0375,University Student,18-24,2026-01-17,1,Social & Vibrant
+USR_0376,University Student,18-24,2026-09-25,0,Cultural
+USR_0377,Local Resident,18-24,2026-07-01,0,Relaxed
+USR_0378,University Student,18-24,2026-01-24,0,Social & Vibrant
+USR_0379,Local Resident,30-34,2026-01-29,0,Energetic
+USR_0380,University Student,18-24,2026-06-20,0,Energetic
+USR_0381,University Student,18-24,2026-08-16,0,Energetic
+USR_0382,Young Professional,25-29,2026-07-07,1,Social & Vibrant
+USR_0383,Young Professional,30-34,2026-08-18,0,Relaxed
+USR_0384,Local Resident,25-29,2026-11-17,0,Social & Vibrant
+USR_0385,Local Resident,35+,2026-04-29,0,Social & Vibrant
+USR_0386,Local Resident,18-24,2026-06-05,0,Cultural
+USR_0387,University Student,18-24,2026-09-29,0,Cultural
+USR_0388,University Student,18-24,2026-06-24,0,Relaxed
+USR_0389,Local Resident,25-29,2026-04-14,0,Energetic
+USR_0390,Local Resident,30-34,2026-04-02,1,Social & Vibrant
+USR_0391,Tourist,30-34,2026-07-05,0,Curious
+USR_0392,University Student,25-29,2026-10-10,0,Social & Vibrant
+USR_0393,University Student,18-24,2026-06-30,1,Social & Vibrant
+USR_0394,Local Resident,18-24,2026-06-19,0,Relaxed
+USR_0395,University Student,18-24,2026-07-06,0,Energetic
+USR_0396,Tourist,25-29,2026-06-24,0,Energetic
+USR_0397,Local Resident,25-29,2026-08-10,0,Social & Vibrant
+USR_0398,Young Professional,25-29,2026-08-21,0,Relaxed
+USR_0399,Local Resident,18-24,2026-06-11,0,Relaxed
+USR_0400,Local Resident,35+,2026-05-14,1,Social & Vibrant
+USR_0401,University Student,18-24,2026-08-12,1,Cultural
+USR_0402,Tourist,25-29,2026-06-02,0,Social & Vibrant
+USR_0403,Young Professional,25-29,2026-02-02,1,Relaxed
+USR_0404,Local Resident,25-29,2026-02-24,0,Energetic
+USR_0405,University Student,18-24,2026-01-07,0,Social & Vibrant
+USR_0406,Tourist,25-29,2026-09-01,0,Energetic
+USR_0407,University Student,18-24,2026-11-09,1,Cultural
+USR_0408,University Student,18-24,2026-05-06,1,Social & Vibrant
+USR_0409,Tourist,18-24,2026-01-12,1,Curious
+USR_0410,University Student,18-24,2026-01-16,0,Energetic
+USR_0411,University Student,25-29,2026-07-27,0,Social & Vibrant
+USR_0412,Tourist,30-34,2026-02-12,0,Relaxed
+USR_0413,Tourist,25-29,2026-05-15,1,Relaxed
+USR_0414,Young Professional,25-29,2026-08-16,1,Cultural
+USR_0415,Young Professional,25-29,2026-04-21,1,Cultural
+USR_0416,Young Professional,30-34,2026-11-03,0,Cultural
+USR_0417,University Student,25-29,2026-06-09,0,Curious
+USR_0418,University Student,18-24,2026-09-21,0,Cultural
+USR_0419,Young Professional,30-34,2026-08-13,0,Energetic
+USR_0420,Local Resident,30-34,2026-08-05,0,Relaxed
+USR_0421,Local Resident,25-29,2026-02-14,0,Energetic
+USR_0422,Local Resident,18-24,2026-08-02,0,Social & Vibrant
+USR_0423,University Student,18-24,2026-02-28,0,Cultural
+USR_0424,Young Professional,35+,2026-05-12,0,Relaxed
+USR_0425,University Student,18-24,2026-04-14,0,Social & Vibrant
+USR_0426,Young Professional,30-34,2026-07-14,1,Social & Vibrant
+USR_0427,Young Professional,25-29,2026-06-06,1,Relaxed
+USR_0428,Tourist,25-29,2026-04-08,0,Energetic
+USR_0429,University Student,18-24,2026-08-14,0,Relaxed
+USR_0430,University Student,18-24,2026-07-24,0,Energetic
+USR_0431,University Student,18-24,2026-03-20,0,Relaxed
+USR_0432,Local Resident,25-29,2026-05-04,0,Energetic
+USR_0433,Young Professional,30-34,2026-08-06,0,Social & Vibrant
+USR_0434,University Student,18-24,2026-01-04,1,Social & Vibrant
+USR_0435,University Student,25-29,2026-03-31,0,Energetic
+USR_0436,Local Resident,18-24,2026-04-14,1,Relaxed
+USR_0437,University Student,18-24,2026-04-29,0,Social & Vibrant
+USR_0438,Local Resident,18-24,2026-05-13,0,Relaxed
+USR_0439,Local Resident,35+,2026-11-08,1,Social & Vibrant
+USR_0440,University Student,25-29,2026-04-06,0,Relaxed
+USR_0441,University Student,18-24,2026-05-23,0,Relaxed
+USR_0442,Tourist,30-34,2026-10-15,0,Energetic
+USR_0443,University Student,18-24,2026-01-28,0,Cultural
+USR_0444,University Student,18-24,2026-10-05,0,Social & Vibrant
+USR_0445,Local Resident,18-24,2026-08-21,1,Curious
+USR_0446,Tourist,30-34,2026-01-17,0,Relaxed
+USR_0447,Tourist,18-24,2026-02-28,1,Energetic
+USR_0448,Local Resident,30-34,2026-03-31,0,Energetic
+USR_0449,University Student,18-24,2026-07-18,1,Energetic
+USR_0450,University Student,18-24,2026-01-26,0,Relaxed
+USR_0451,Local Resident,18-24,2026-01-25,0,Relaxed
+USR_0452,Young Professional,25-29,2026-10-28,0,Social & Vibrant
+USR_0453,Young Professional,25-29,2026-09-24,0,Social & Vibrant
+USR_0454,Tourist,25-29,2026-06-30,0,Relaxed
+USR_0455,University Student,18-24,2026-03-09,0,Relaxed
+USR_0456,Young Professional,35+,2026-11-17,1,Relaxed
+USR_0457,University Student,18-24,2026-02-18,0,Social & Vibrant
+USR_0458,Young Professional,25-29,2026-06-24,0,Cultural
+USR_0459,University Student,18-24,2026-02-21,1,Cultural
+USR_0460,University Student,18-24,2026-04-12,1,Curious
+USR_0461,University Student,18-24,2026-08-04,0,Relaxed
+USR_0462,Young Professional,25-29,2026-07-07,1,Energetic
+USR_0463,Local Resident,35+,2026-02-26,0,Cultural
+USR_0464,Young Professional,25-29,2026-02-16,1,Relaxed
+USR_0465,Tourist,35+,2026-06-08,0,Relaxed
+USR_0466,University Student,18-24,2026-06-23,0,Curious
+USR_0467,University Student,18-24,2026-08-30,0,Relaxed
+USR_0468,Local Resident,35+,2026-10-09,0,Relaxed
+USR_0469,University Student,18-24,2026-08-29,0,Social & Vibrant
+USR_0470,Tourist,30-34,2026-01-05,0,Social & Vibrant
+USR_0471,University Student,18-24,2026-03-25,0,Cultural
+USR_0472,Tourist,35+,2026-11-04,0,Energetic
+USR_0473,University Student,18-24,2026-09-05,0,Relaxed
+USR_0474,Tourist,30-34,2026-02-23,0,Social & Vibrant
+USR_0475,Young Professional,30-34,2026-06-10,1,Energetic
+USR_0476,Tourist,25-29,2026-08-14,0,Energetic
+USR_0477,University Student,18-24,2026-01-15,0,Social & Vibrant
+USR_0478,Young Professional,25-29,2026-08-12,1,Cultural
+USR_0479,Tourist,18-24,2026-03-02,0,Social & Vibrant
+USR_0480,Young Professional,30-34,2026-05-02,1,Relaxed
+USR_0481,Young Professional,25-29,2026-10-04,1,Energetic
+USR_0482,Young Professional,35+,2026-02-15,1,Social & Vibrant
+USR_0483,Young Professional,30-34,2026-10-21,1,Cultural
+USR_0484,Young Professional,30-34,2026-03-03,0,Cultural
+USR_0485,Young Professional,25-29,2026-03-27,1,Cultural
+USR_0486,Tourist,35+,2026-07-29,0,Social & Vibrant
+USR_0487,University Student,25-29,2026-03-19,0,Social & Vibrant
+USR_0488,University Student,18-24,2026-07-21,1,Social & Vibrant
+USR_0489,Tourist,30-34,2026-10-29,0,Relaxed
+USR_0490,Tourist,30-34,2026-08-11,0,Cultural
+USR_0491,Young Professional,25-29,2026-08-10,0,Cultural
+USR_0492,Young Professional,25-29,2026-01-03,1,Energetic
+USR_0493,University Student,18-24,2026-01-06,0,Curious
+USR_0494,University Student,18-24,2026-04-03,0,Cultural
+USR_0495,Young Professional,25-29,2026-01-08,1,Relaxed
+USR_0496,University Student,18-24,2026-08-23,1,Social & Vibrant
+USR_0497,Young Professional,25-29,2026-04-18,0,Energetic
+USR_0498,University Student,18-24,2026-06-10,1,Social & Vibrant
+USR_0499,Tourist,35+,2026-07-28,0,Social & Vibrant
+USR_0500,Tourist,25-29,2026-08-28,0,Relaxed
+USR_0501,Young Professional,35+,2026-02-19,0,Cultural
+USR_0502,Young Professional,25-29,2026-01-11,0,Social & Vibrant
+USR_0503,University Student,18-24,2026-06-05,1,Cultural
+USR_0504,Local Resident,25-29,2026-03-11,1,Cultural
+USR_0505,Young Professional,25-29,2026-06-18,0,Relaxed
+USR_0506,University Student,18-24,2026-09-29,0,Social & Vibrant
+USR_0507,Tourist,30-34,2026-03-09,0,Social & Vibrant
+USR_0508,Local Resident,18-24,2026-09-09,0,Energetic
+USR_0509,Tourist,30-34,2026-02-17,0,Energetic
+USR_0510,Local Resident,30-34,2026-07-03,1,Curious
+USR_0511,Young Professional,25-29,2026-11-16,0,Energetic
+USR_0512,University Student,18-24,2026-07-06,1,Social & Vibrant
+USR_0513,Tourist,30-34,2026-03-31,0,Social & Vibrant
+USR_0514,Local Resident,25-29,2026-05-19,0,Cultural
+USR_0515,University Student,18-24,2026-03-30,0,Social & Vibrant
+USR_0516,University Student,25-29,2026-10-01,0,Relaxed
+USR_0517,University Student,18-24,2026-01-19,0,Relaxed
+USR_0518,Local Resident,30-34,2026-11-07,0,Social & Vibrant
+USR_0519,Tourist,35+,2026-06-03,0,Social & Vibrant
+USR_0520,University Student,18-24,2026-09-17,0,Relaxed
+USR_0521,Young Professional,25-29,2026-04-18,0,Social & Vibrant
+USR_0522,University Student,18-24,2026-10-12,0,Social & Vibrant
+USR_0523,Tourist,25-29,2026-02-28,0,Cultural
+USR_0524,Local Resident,18-24,2026-05-05,0,Cultural
+USR_0525,Local Resident,30-34,2026-09-30,0,Social & Vibrant
+USR_0526,Young Professional,25-29,2026-04-17,0,Cultural
+USR_0527,University Student,18-24,2026-10-26,1,Relaxed
+USR_0528,University Student,25-29,2026-09-02,0,Relaxed
+USR_0529,University Student,18-24,2026-09-04,0,Cultural
+USR_0530,Local Resident,30-34,2026-01-08,0,Cultural
+USR_0531,Local Resident,25-29,2026-05-21,0,Cultural
+USR_0532,Tourist,30-34,2026-01-08,0,Social & Vibrant
+USR_0533,Tourist,25-29,2026-04-04,1,Social & Vibrant
+USR_0534,Young Professional,25-29,2026-11-17,1,Curious
+USR_0535,Local Resident,18-24,2026-02-08,0,Relaxed
+USR_0536,Tourist,35+,2026-03-22,0,Social & Vibrant
+USR_0537,Local Resident,25-29,2026-07-06,0,Cultural
+USR_0538,University Student,18-24,2026-03-25,0,Cultural
+USR_0539,Young Professional,25-29,2026-03-29,0,Cultural
+USR_0540,University Student,18-24,2026-08-30,0,Relaxed
+USR_0541,Tourist,30-34,2026-04-03,0,Cultural
+USR_0542,Young Professional,30-34,2026-03-27,1,Social & Vibrant
+USR_0543,University Student,18-24,2026-02-13,1,Social & Vibrant
+USR_0544,Young Professional,25-29,2026-05-17,1,Energetic
+USR_0545,Young Professional,25-29,2026-03-15,0,Social & Vibrant
+USR_0546,University Student,18-24,2026-02-05,1,Relaxed
+USR_0547,University Student,18-24,2026-04-11,0,Energetic
+USR_0548,Young Professional,25-29,2026-06-05,1,Relaxed
+USR_0549,Young Professional,30-34,2026-09-12,1,Social & Vibrant
+USR_0550,Local Resident,18-24,2026-06-20,0,Social & Vibrant
+USR_0551,Young Professional,25-29,2026-08-04,0,Relaxed
+USR_0552,Local Resident,18-24,2026-06-19,1,Relaxed
+USR_0553,Young Professional,25-29,2026-09-09,1,Cultural
+USR_0554,Young Professional,25-29,2026-11-18,0,Cultural
+USR_0555,Local Resident,35+,2026-02-24,0,Relaxed
+USR_0556,University Student,18-24,2026-04-01,0,Cultural
+USR_0557,University Student,25-29,2026-10-05,0,Social & Vibrant
+USR_0558,University Student,18-24,2026-04-11,1,Social & Vibrant
+USR_0559,Local Resident,18-24,2026-06-04,0,Cultural
+USR_0560,Young Professional,25-29,2026-05-21,0,Relaxed
+USR_0561,Local Resident,25-29,2026-06-22,0,Curious
+USR_0562,University Student,18-24,2026-01-10,0,Relaxed
+USR_0563,University Student,18-24,2026-08-16,1,Cultural
+USR_0564,University Student,18-24,2026-09-22,0,Relaxed
+USR_0565,University Student,18-24,2026-09-05,1,Relaxed
+USR_0566,Young Professional,25-29,2026-09-04,0,Relaxed
+USR_0567,University Student,18-24,2026-06-04,0,Energetic
+USR_0568,Young Professional,25-29,2026-02-03,0,Energetic
+USR_0569,Tourist,25-29,2026-05-09,0,Curious
+USR_0570,University Student,18-24,2026-06-09,0,Social & Vibrant
+USR_0571,Young Professional,25-29,2026-03-30,1,Social & Vibrant
+USR_0572,Local Resident,30-34,2026-04-03,0,Relaxed
+USR_0573,University Student,25-29,2026-11-23,1,Energetic
+USR_0574,Young Professional,35+,2026-08-29,1,Cultural
+USR_0575,Local Resident,30-34,2026-11-19,0,Relaxed
+USR_0576,Tourist,25-29,2026-04-27,0,Energetic
+USR_0577,University Student,18-24,2026-04-04,0,Relaxed
+USR_0578,Tourist,25-29,2026-06-12,0,Energetic
+USR_0579,Young Professional,25-29,2026-04-09,0,Curious
+USR_0580,University Student,18-24,2026-04-23,0,Social & Vibrant
+USR_0581,Young Professional,25-29,2026-04-01,0,Relaxed
+USR_0582,Tourist,35+,2026-07-25,0,Curious
+USR_0583,Young Professional,25-29,2026-01-17,0,Cultural
+USR_0584,University Student,18-24,2026-10-01,0,Energetic
+USR_0585,Young Professional,30-34,2026-06-22,0,Relaxed
+USR_0586,University Student,25-29,2026-04-26,0,Social & Vibrant
+USR_0587,University Student,18-24,2026-06-30,0,Relaxed
+USR_0588,University Student,18-24,2026-04-01,0,Cultural
+USR_0589,University Student,18-24,2026-03-23,1,Energetic
+USR_0590,University Student,18-24,2026-11-20,1,Social & Vibrant
+USR_0591,University Student,18-24,2026-04-24,0,Social & Vibrant
+USR_0592,Young Professional,30-34,2026-09-14,0,Social & Vibrant
+USR_0593,University Student,18-24,2026-02-27,0,Social & Vibrant
+USR_0594,University Student,18-24,2026-06-03,1,Social & Vibrant
+USR_0595,Tourist,18-24,2026-04-26,0,Relaxed
+USR_0596,Young Professional,25-29,2026-09-23,0,Social & Vibrant
+USR_0597,Young Professional,30-34,2026-11-11,0,Social & Vibrant
+USR_0598,University Student,18-24,2026-07-22,0,Energetic
+USR_0599,University Student,18-24,2026-02-10,0,Social & Vibrant
+USR_0600,University Student,18-24,2026-04-15,1,Social & Vibrant
+USR_0601,University Student,25-29,2026-07-12,0,Relaxed
+USR_0602,University Student,18-24,2026-10-05,0,Social & Vibrant
+USR_0603,University Student,18-24,2026-08-25,0,Relaxed
+USR_0604,University Student,18-24,2026-08-09,1,Social & Vibrant
+USR_0605,University Student,18-24,2026-03-09,1,Cultural
+USR_0606,Young Professional,30-34,2026-07-16,0,Curious
+USR_0607,University Student,18-24,2026-09-13,0,Cultural
+USR_0608,University Student,18-24,2026-05-19,0,Relaxed
+USR_0609,Young Professional,25-29,2026-11-08,0,Cultural
+USR_0610,Young Professional,25-29,2026-05-29,0,Energetic
+USR_0611,University Student,18-24,2026-04-09,1,Social & Vibrant
+USR_0612,Local Resident,30-34,2026-03-17,0,Relaxed
+USR_0613,Young Professional,25-29,2026-10-09,0,Cultural
+USR_0614,University Student,18-24,2026-04-19,0,Relaxed
+USR_0615,Local Resident,18-24,2026-07-07,0,Social & Vibrant
+USR_0616,Tourist,35+,2026-07-18,0,Cultural
+USR_0617,University Student,18-24,2026-10-30,0,Cultural
+USR_0618,University Student,18-24,2026-11-23,0,Social & Vibrant
+USR_0619,Local Resident,30-34,2026-06-03,1,Relaxed
+USR_0620,Local Resident,25-29,2026-02-09,1,Social & Vibrant
+USR_0621,University Student,18-24,2026-05-13,0,Energetic
+USR_0622,University Student,18-24,2026-05-12,1,Social & Vibrant
+USR_0623,University Student,18-24,2026-10-06,1,Relaxed
+USR_0624,Young Professional,30-34,2026-03-25,0,Cultural
+USR_0625,Young Professional,30-34,2026-08-30,0,Relaxed
+USR_0626,University Student,18-24,2026-04-26,0,Energetic
+USR_0627,Young Professional,25-29,2026-04-19,1,Relaxed
+USR_0628,Local Resident,35+,2026-08-09,0,Social & Vibrant
+USR_0629,University Student,18-24,2026-02-10,0,Energetic
+USR_0630,University Student,18-24,2026-05-27,1,Social & Vibrant
+USR_0631,Local Resident,35+,2026-04-22,0,Relaxed
+USR_0632,Tourist,30-34,2026-04-13,0,Social & Vibrant
+USR_0633,Young Professional,30-34,2026-02-15,0,Energetic
+USR_0634,Young Professional,30-34,2026-11-20,1,Curious
+USR_0635,University Student,18-24,2026-09-28,0,Curious
+USR_0636,Young Professional,30-34,2026-07-14,0,Relaxed
+USR_0637,Young Professional,25-29,2026-10-07,0,Social & Vibrant
+USR_0638,University Student,18-24,2026-10-10,0,Relaxed
+USR_0639,University Student,25-29,2026-02-09,0,Cultural
+USR_0640,University Student,18-24,2026-07-08,0,Social & Vibrant
+USR_0641,University Student,18-24,2026-06-13,0,Curious
+USR_0642,University Student,18-24,2026-01-24,0,Relaxed
+USR_0643,University Student,18-24,2026-01-24,0,Curious
+USR_0644,University Student,18-24,2026-01-04,1,Cultural
+USR_0645,University Student,25-29,2026-11-19,1,Cultural
+USR_0646,Tourist,18-24,2026-10-17,0,Relaxed
+USR_0647,Young Professional,25-29,2026-06-30,0,Social & Vibrant
+USR_0648,Young Professional,25-29,2026-09-05,0,Relaxed
+USR_0649,Local Resident,35+,2026-04-26,1,Relaxed
+USR_0650,Young Professional,30-34,2026-10-06,0,Social & Vibrant
+USR_0651,University Student,18-24,2026-03-10,1,Relaxed
+USR_0652,Young Professional,30-34,2026-09-11,1,Relaxed
+USR_0653,Young Professional,30-34,2026-06-30,0,Energetic
+USR_0654,Local Resident,30-34,2026-11-14,1,Energetic
+USR_0655,Young Professional,35+,2026-06-18,1,Social & Vibrant
+USR_0656,University Student,18-24,2026-11-09,0,Curious
+USR_0657,University Student,18-24,2026-09-06,0,Social & Vibrant
+USR_0658,University Student,18-24,2026-07-07,1,Relaxed
+USR_0659,Young Professional,30-34,2026-02-23,1,Relaxed
+USR_0660,Young Professional,30-34,2026-11-22,1,Cultural
+USR_0661,University Student,18-24,2026-11-09,1,Social & Vibrant
+USR_0662,Tourist,30-34,2026-05-18,0,Relaxed
+USR_0663,Young Professional,25-29,2026-06-17,1,Energetic
+USR_0664,University Student,18-24,2026-04-13,0,Social & Vibrant
+USR_0665,University Student,25-29,2026-03-26,0,Energetic
+USR_0666,University Student,25-29,2026-11-13,0,Curious
+USR_0667,University Student,18-24,2026-07-31,0,Curious
+USR_0668,University Student,18-24,2026-01-03,0,Social & Vibrant
+USR_0669,University Student,18-24,2026-06-28,0,Social & Vibrant
+USR_0670,University Student,18-24,2026-10-30,0,Relaxed
+USR_0671,University Student,18-24,2026-02-07,0,Relaxed
+USR_0672,Tourist,18-24,2026-08-27,0,Social & Vibrant
+USR_0673,University Student,18-24,2026-06-18,1,Social & Vibrant
+USR_0674,Young Professional,30-34,2026-11-10,1,Curious
+USR_0675,University Student,18-24,2026-11-02,0,Curious
+USR_0676,Tourist,25-29,2026-01-30,0,Social & Vibrant
+USR_0677,University Student,18-24,2026-07-09,0,Relaxed
+USR_0678,University Student,18-24,2026-01-25,0,Relaxed
+USR_0679,Tourist,25-29,2026-04-22,0,Social & Vibrant
+USR_0680,Local Resident,25-29,2026-07-25,0,Energetic
+USR_0681,Local Resident,30-34,2026-07-04,1,Energetic
+USR_0682,University Student,18-24,2026-02-16,1,Cultural
+USR_0683,University Student,18-24,2026-08-16,0,Cultural
+USR_0684,Young Professional,30-34,2026-02-08,0,Energetic
+USR_0685,Tourist,18-24,2026-01-16,0,Energetic
+USR_0686,Young Professional,25-29,2026-01-22,0,Social & Vibrant
+USR_0687,Young Professional,25-29,2026-08-01,1,Energetic
+USR_0688,University Student,18-24,2026-11-06,0,Relaxed
+USR_0689,Local Resident,30-34,2026-05-29,0,Social & Vibrant
+USR_0690,University Student,25-29,2026-08-29,0,Social & Vibrant
+USR_0691,University Student,18-24,2026-09-29,0,Social & Vibrant
+USR_0692,Young Professional,25-29,2026-02-28,1,Curious
+USR_0693,Young Professional,30-34,2026-10-14,1,Social & Vibrant
+USR_0694,University Student,18-24,2026-07-21,0,Social & Vibrant
+USR_0695,University Student,18-24,2026-02-01,0,Relaxed
+USR_0696,Young Professional,30-34,2026-06-11,0,Energetic
+USR_0697,University Student,18-24,2026-09-12,1,Social & Vibrant
+USR_0698,Young Professional,25-29,2026-09-11,0,Curious
+USR_0699,University Student,18-24,2026-01-09,1,Cultural
+USR_0700,Young Professional,30-34,2026-05-19,1,Energetic
+USR_0701,Young Professional,30-34,2026-01-10,0,Energetic
+USR_0702,University Student,18-24,2026-08-02,0,Social & Vibrant
+USR_0703,University Student,18-24,2026-09-30,1,Relaxed
+USR_0704,University Student,18-24,2026-11-20,1,Cultural
+USR_0705,University Student,18-24,2026-02-17,0,Social & Vibrant
+USR_0706,Tourist,18-24,2026-04-21,1,Social & Vibrant
+USR_0707,University Student,25-29,2026-06-02,0,Energetic
+USR_0708,Local Resident,25-29,2026-05-03,0,Social & Vibrant
+USR_0709,University Student,18-24,2026-04-12,1,Curious
+USR_0710,Young Professional,25-29,2026-08-29,1,Social & Vibrant
+USR_0711,Local Resident,25-29,2026-11-17,0,Cultural
+USR_0712,Young Professional,30-34,2026-07-10,0,Relaxed
+USR_0713,Young Professional,35+,2026-08-05,0,Cultural
+USR_0714,University Student,18-24,2026-02-20,0,Relaxed
+USR_0715,University Student,18-24,2026-10-19,0,Relaxed
+USR_0716,Tourist,30-34,2026-03-22,0,Cultural
+USR_0717,Local Resident,35+,2026-03-29,0,Relaxed
+USR_0718,Tourist,25-29,2026-07-13,0,Relaxed
+USR_0719,University Student,18-24,2026-04-14,0,Relaxed
+USR_0720,Local Resident,25-29,2026-09-28,0,Energetic
+USR_0721,Tourist,30-34,2026-04-06,0,Relaxed
+USR_0722,University Student,18-24,2026-07-17,0,Curious
+USR_0723,University Student,18-24,2026-01-01,1,Social & Vibrant
+USR_0724,Local Resident,25-29,2026-06-16,0,Relaxed
+USR_0725,Young Professional,30-34,2026-05-06,1,Cultural
+USR_0726,Local Resident,18-24,2026-11-09,1,Energetic
+USR_0727,University Student,18-24,2026-03-22,1,Cultural
+USR_0728,Local Resident,25-29,2026-09-08,0,Curious
+USR_0729,University Student,18-24,2026-06-18,0,Relaxed
+USR_0730,University Student,18-24,2026-03-14,0,Social & Vibrant
+USR_0731,University Student,18-24,2026-05-21,0,Social & Vibrant
+USR_0732,Local Resident,25-29,2026-03-11,0,Cultural
+USR_0733,Young Professional,30-34,2026-09-19,1,Cultural
+USR_0734,Young Professional,30-34,2026-11-04,0,Social & Vibrant
+USR_0735,University Student,18-24,2026-09-02,0,Social & Vibrant
+USR_0736,Local Resident,30-34,2026-01-03,0,Social & Vibrant
+USR_0737,University Student,18-24,2026-03-04,0,Cultural
+USR_0738,Local Resident,30-34,2026-02-18,0,Relaxed
+USR_0739,Young Professional,25-29,2026-03-17,1,Relaxed
+USR_0740,University Student,18-24,2026-06-24,0,Relaxed
+USR_0741,Young Professional,25-29,2026-04-19,1,Cultural
+USR_0742,University Student,18-24,2026-07-02,0,Energetic
+USR_0743,Local Resident,30-34,2026-07-11,1,Energetic
+USR_0744,Young Professional,30-34,2026-03-06,1,Social & Vibrant
+USR_0745,University Student,18-24,2026-09-28,0,Relaxed
+USR_0746,Tourist,25-29,2026-04-10,0,Energetic
+USR_0747,University Student,18-24,2026-02-01,0,Curious
+USR_0748,Young Professional,25-29,2026-05-08,1,Social & Vibrant
+USR_0749,Tourist,25-29,2026-02-12,1,Social & Vibrant
+USR_0750,Young Professional,25-29,2026-03-19,0,Social & Vibrant
+USR_0751,University Student,18-24,2026-11-10,1,Relaxed
+USR_0752,Tourist,18-24,2026-10-16,1,Cultural
+USR_0753,Young Professional,30-34,2026-09-27,0,Social & Vibrant
+USR_0754,University Student,18-24,2026-06-11,0,Relaxed
+USR_0755,University Student,25-29,2026-07-08,0,Relaxed
+USR_0756,Local Resident,35+,2026-09-04,0,Social & Vibrant
+USR_0757,Young Professional,30-34,2026-08-04,0,Relaxed
+USR_0758,Young Professional,25-29,2026-11-11,1,Social & Vibrant
+USR_0759,Tourist,30-34,2026-06-17,0,Relaxed
+USR_0760,Local Resident,30-34,2026-07-12,0,Energetic
+USR_0761,University Student,18-24,2026-10-10,1,Relaxed
+USR_0762,University Student,18-24,2026-01-13,0,Social & Vibrant
+USR_0763,University Student,18-24,2026-08-28,1,Curious
+USR_0764,Local Resident,25-29,2026-11-16,0,Energetic
+USR_0765,University Student,18-24,2026-05-27,1,Cultural
+USR_0766,Young Professional,30-34,2026-07-23,0,Social & Vibrant
+USR_0767,Local Resident,18-24,2026-03-21,0,Social & Vibrant
+USR_0768,Local Resident,25-29,2026-02-12,1,Social & Vibrant
+USR_0769,University Student,18-24,2026-03-30,1,Social & Vibrant
+USR_0770,Local Resident,18-24,2026-05-28,0,Relaxed
+USR_0771,University Student,18-24,2026-04-05,0,Curious
+USR_0772,Local Resident,30-34,2026-05-31,0,Relaxed
+USR_0773,University Student,18-24,2026-01-02,0,Social & Vibrant
+USR_0774,University Student,18-24,2026-01-22,0,Energetic
+USR_0775,Local Resident,25-29,2026-11-09,0,Social & Vibrant
+USR_0776,University Student,25-29,2026-11-24,0,Energetic
+USR_0777,University Student,18-24,2026-01-07,0,Energetic
+USR_0778,Local Resident,25-29,2026-07-25,0,Cultural
+USR_0779,Local Resident,35+,2026-04-24,0,Curious
+USR_0780,Young Professional,30-34,2026-09-29,0,Social & Vibrant
+USR_0781,Young Professional,25-29,2026-03-24,0,Relaxed
+USR_0782,Young Professional,30-34,2026-06-28,0,Curious
+USR_0783,University Student,18-24,2026-07-29,1,Cultural
+USR_0784,University Student,18-24,2026-11-24,1,Relaxed
+USR_0785,University Student,18-24,2026-05-04,0,Curious
+USR_0786,Tourist,18-24,2026-04-23,0,Social & Vibrant
+USR_0787,Young Professional,30-34,2026-01-12,0,Curious
+USR_0788,University Student,18-24,2026-05-06,1,Social & Vibrant
+USR_0789,Young Professional,25-29,2026-02-22,0,Energetic
+USR_0790,Tourist,30-34,2026-10-10,0,Curious
+USR_0791,University Student,18-24,2026-05-20,1,Social & Vibrant
+USR_0792,Young Professional,25-29,2026-04-07,0,Relaxed
+USR_0793,Young Professional,30-34,2026-01-05,0,Relaxed
+USR_0794,Young Professional,25-29,2026-02-26,0,Curious
+USR_0795,University Student,18-24,2026-03-10,0,Cultural
+USR_0796,Local Resident,30-34,2026-04-28,0,Energetic
+USR_0797,Tourist,35+,2026-02-28,0,Energetic
+USR_0798,Young Professional,25-29,2026-02-02,1,Cultural
+USR_0799,Young Professional,25-29,2026-11-14,0,Relaxed
+USR_0800,Tourist,25-29,2026-02-19,0,Relaxed
+USR_0801,Local Resident,25-29,2026-01-19,0,Cultural
+USR_0802,University Student,18-24,2026-08-02,0,Relaxed
+USR_0803,Young Professional,35+,2026-07-16,0,Social & Vibrant
+USR_0804,Young Professional,25-29,2026-02-16,1,Social & Vibrant
+USR_0805,Young Professional,25-29,2026-06-16,0,Social & Vibrant
+USR_0806,Local Resident,30-34,2026-10-16,0,Cultural
+USR_0807,Tourist,25-29,2026-05-21,1,Relaxed
+USR_0808,Tourist,30-34,2026-03-25,0,Energetic
+USR_0809,Young Professional,25-29,2026-07-01,1,Relaxed
+USR_0810,University Student,18-24,2026-03-20,0,Social & Vibrant
+USR_0811,Tourist,18-24,2026-08-03,0,Relaxed
+USR_0812,Local Resident,18-24,2026-01-14,0,Cultural
+USR_0813,University Student,25-29,2026-08-03,1,Energetic
+USR_0814,Tourist,18-24,2026-05-08,1,Curious
+USR_0815,Local Resident,25-29,2026-11-06,0,Energetic
+USR_0816,Young Professional,25-29,2026-09-05,0,Energetic
+USR_0817,Young Professional,25-29,2026-01-29,0,Energetic
+USR_0818,University Student,25-29,2026-10-07,0,Curious
+USR_0819,University Student,18-24,2026-11-15,0,Cultural
+USR_0820,University Student,18-24,2026-07-21,0,Social & Vibrant
+USR_0821,Local Resident,35+,2026-02-26,0,Relaxed
+USR_0822,University Student,18-24,2026-08-06,0,Energetic
+USR_0823,University Student,25-29,2026-03-03,0,Cultural
+USR_0824,University Student,18-24,2026-06-06,0,Social & Vibrant
+USR_0825,Young Professional,25-29,2026-07-21,1,Cultural
+USR_0826,Tourist,25-29,2026-01-17,0,Curious
+USR_0827,University Student,18-24,2026-11-18,0,Social & Vibrant
+USR_0828,University Student,25-29,2026-01-06,1,Curious
+USR_0829,Local Resident,25-29,2026-02-27,1,Social & Vibrant
+USR_0830,Young Professional,30-34,2026-11-21,0,Social & Vibrant
+USR_0831,University Student,18-24,2026-11-14,0,Social & Vibrant
+USR_0832,Young Professional,30-34,2026-06-18,0,Social & Vibrant
+USR_0833,University Student,18-24,2026-03-23,0,Cultural
+USR_0834,University Student,25-29,2026-08-07,0,Social & Vibrant
+USR_0835,Young Professional,30-34,2026-06-26,0,Social & Vibrant
+USR_0836,University Student,18-24,2026-07-23,0,Social & Vibrant
+USR_0837,Tourist,18-24,2026-03-12,0,Social & Vibrant
+USR_0838,University Student,18-24,2026-09-23,0,Social & Vibrant
+USR_0839,Young Professional,25-29,2026-04-08,1,Energetic
+USR_0840,Young Professional,25-29,2026-10-18,0,Social & Vibrant
+USR_0841,University Student,18-24,2026-07-27,0,Cultural
+USR_0842,Young Professional,30-34,2026-01-02,1,Cultural
+USR_0843,University Student,18-24,2026-05-04,1,Social & Vibrant
+USR_0844,Tourist,18-24,2026-10-07,0,Curious
+USR_0845,University Student,18-24,2026-03-15,0,Social & Vibrant
+USR_0846,University Student,18-24,2026-06-15,0,Social & Vibrant
+USR_0847,University Student,18-24,2026-01-22,1,Social & Vibrant
+USR_0848,Tourist,30-34,2026-06-03,1,Relaxed
+USR_0849,Young Professional,25-29,2026-10-22,0,Relaxed
+USR_0850,Young Professional,25-29,2026-08-07,0,Cultural
+USR_0851,University Student,18-24,2026-06-06,0,Relaxed
+USR_0852,Local Resident,25-29,2026-08-18,0,Energetic
+USR_0853,University Student,18-24,2026-01-20,0,Social & Vibrant
+USR_0854,Tourist,35+,2026-02-10,0,Cultural
+USR_0855,University Student,18-24,2026-05-28,0,Social & Vibrant
+USR_0856,University Student,18-24,2026-04-18,0,Social & Vibrant
+USR_0857,University Student,18-24,2026-03-25,0,Social & Vibrant
+USR_0858,Young Professional,25-29,2026-11-18,0,Social & Vibrant
+USR_0859,Young Professional,30-34,2026-11-05,0,Relaxed
+USR_0860,University Student,18-24,2026-10-17,0,Cultural
+USR_0861,Local Resident,18-24,2026-11-19,1,Social & Vibrant
+USR_0862,Young Professional,25-29,2026-05-14,0,Energetic
+USR_0863,Young Professional,30-34,2026-07-26,1,Energetic
+USR_0864,Young Professional,25-29,2026-10-10,0,Cultural
+USR_0865,University Student,18-24,2026-09-23,0,Social & Vibrant
+USR_0866,Young Professional,30-34,2026-03-14,0,Relaxed
+USR_0867,University Student,18-24,2026-02-17,1,Curious
+USR_0868,University Student,18-24,2026-11-22,0,Energetic
+USR_0869,Local Resident,18-24,2026-08-21,0,Relaxed
+USR_0870,Tourist,25-29,2026-04-10,0,Social & Vibrant
+USR_0871,University Student,18-24,2026-02-28,0,Social & Vibrant
+USR_0872,University Student,18-24,2026-09-15,0,Energetic
+USR_0873,Young Professional,25-29,2026-03-06,0,Energetic
+USR_0874,University Student,18-24,2026-03-24,1,Social & Vibrant
+USR_0875,University Student,18-24,2026-06-03,1,Energetic
+USR_0876,University Student,18-24,2026-09-23,0,Energetic
+USR_0877,Local Resident,18-24,2026-11-05,0,Relaxed
+USR_0878,Young Professional,25-29,2026-03-20,1,Energetic
+USR_0879,University Student,25-29,2026-11-11,0,Cultural
+USR_0880,University Student,18-24,2026-05-30,0,Relaxed
+USR_0881,University Student,18-24,2026-02-17,0,Curious
+USR_0882,Young Professional,25-29,2026-09-05,0,Social & Vibrant
+USR_0883,University Student,18-24,2026-10-05,0,Social & Vibrant
+USR_0884,University Student,25-29,2026-04-08,0,Social & Vibrant
+USR_0885,Local Resident,25-29,2026-01-25,0,Social & Vibrant
+USR_0886,University Student,18-24,2026-10-11,1,Social & Vibrant
+USR_0887,Young Professional,25-29,2026-10-28,1,Social & Vibrant
+USR_0888,University Student,18-24,2026-03-09,0,Cultural
+USR_0889,University Student,18-24,2026-01-07,0,Social & Vibrant
+USR_0890,University Student,18-24,2026-11-01,0,Cultural
+USR_0891,Local Resident,30-34,2026-05-17,0,Social & Vibrant
+USR_0892,Local Resident,35+,2026-06-13,0,Curious
+USR_0893,Local Resident,18-24,2026-03-24,0,Energetic
+USR_0894,University Student,18-24,2026-05-18,0,Social & Vibrant
+USR_0895,Young Professional,25-29,2026-03-14,1,Cultural
+USR_0896,University Student,18-24,2026-08-25,0,Relaxed
+USR_0897,University Student,18-24,2026-02-15,0,Cultural
+USR_0898,Tourist,30-34,2026-04-16,1,Relaxed
+USR_0899,University Student,18-24,2026-10-15,0,Energetic
+USR_0900,University Student,18-24,2026-09-19,1,Cultural
+USR_0901,University Student,25-29,2026-06-25,0,Relaxed
+USR_0902,University Student,18-24,2026-06-15,0,Social & Vibrant
+USR_0903,University Student,18-24,2026-05-25,0,Cultural
+USR_0904,Young Professional,30-34,2026-11-26,0,Relaxed
+USR_0905,Young Professional,30-34,2026-10-10,1,Relaxed
+USR_0906,Tourist,25-29,2026-02-23,0,Social & Vibrant
+USR_0907,Local Resident,35+,2026-06-27,0,Relaxed
+USR_0908,University Student,25-29,2026-09-01,0,Curious
+USR_0909,University Student,18-24,2026-05-07,0,Social & Vibrant
+USR_0910,University Student,25-29,2026-09-28,0,Relaxed
+USR_0911,Young Professional,25-29,2026-05-12,0,Energetic
+USR_0912,University Student,18-24,2026-04-03,0,Cultural
+USR_0913,Young Professional,25-29,2026-03-14,0,Relaxed
+USR_0914,University Student,25-29,2026-09-05,0,Relaxed
+USR_0915,Young Professional,30-34,2026-09-30,0,Curious
+USR_0916,Young Professional,25-29,2026-02-12,0,Energetic
+USR_0917,University Student,18-24,2026-02-10,0,Social & Vibrant
+USR_0918,Tourist,30-34,2026-06-19,0,Social & Vibrant
+USR_0919,Local Resident,18-24,2026-07-31,0,Relaxed
+USR_0920,University Student,25-29,2026-06-17,0,Social & Vibrant
+USR_0921,Local Resident,30-34,2026-02-08,0,Social & Vibrant
+USR_0922,Young Professional,25-29,2026-09-02,0,Cultural
+USR_0923,Tourist,35+,2026-05-31,0,Social & Vibrant
+USR_0924,Local Resident,25-29,2026-04-21,0,Energetic
+USR_0925,Young Professional,35+,2026-02-16,0,Social & Vibrant
+USR_0926,University Student,18-24,2026-03-04,1,Cultural
+USR_0927,University Student,18-24,2026-08-13,1,Cultural
+USR_0928,Young Professional,25-29,2026-03-10,1,Social & Vibrant
+USR_0929,Young Professional,30-34,2026-10-26,0,Relaxed
+USR_0930,University Student,18-24,2026-10-17,1,Social & Vibrant
+USR_0931,University Student,18-24,2026-10-23,1,Cultural
+USR_0932,Local Resident,18-24,2026-07-22,0,Cultural
+USR_0933,Tourist,25-29,2026-03-02,0,Relaxed
+USR_0934,Young Professional,25-29,2026-11-14,0,Relaxed
+USR_0935,University Student,18-24,2026-11-10,0,Relaxed
+USR_0936,University Student,25-29,2026-06-10,1,Energetic
+USR_0937,University Student,18-24,2026-01-16,0,Relaxed
+USR_0938,Tourist,30-34,2026-04-04,0,Social & Vibrant
+USR_0939,University Student,18-24,2026-10-31,0,Relaxed
+USR_0940,Young Professional,30-34,2026-05-18,0,Social & Vibrant
+USR_0941,University Student,18-24,2026-02-07,0,Cultural
+USR_0942,Young Professional,25-29,2026-05-07,0,Social & Vibrant
+USR_0943,Young Professional,30-34,2026-10-02,0,Energetic
+USR_0944,Local Resident,25-29,2026-06-13,1,Social & Vibrant
+USR_0945,University Student,18-24,2026-11-15,1,Social & Vibrant
+USR_0946,University Student,18-24,2026-03-18,1,Energetic
+USR_0947,University Student,18-24,2026-06-23,0,Curious
+USR_0948,Tourist,25-29,2026-11-17,0,Cultural
+USR_0949,Local Resident,25-29,2026-04-01,1,Social & Vibrant
+USR_0950,Young Professional,30-34,2026-08-26,0,Social & Vibrant
+USR_0951,Young Professional,25-29,2026-09-21,1,Cultural
+USR_0952,Young Professional,25-29,2026-06-28,1,Relaxed
+USR_0953,University Student,18-24,2026-07-28,0,Social & Vibrant
+USR_0954,Tourist,30-34,2026-03-14,1,Cultural
+USR_0955,University Student,18-24,2026-04-17,0,Cultural
+USR_0956,University Student,18-24,2026-10-22,0,Curious
+USR_0957,Young Professional,25-29,2026-10-11,1,Curious
+USR_0958,University Student,18-24,2026-07-01,1,Cultural
+USR_0959,University Student,18-24,2026-02-06,0,Social & Vibrant
+USR_0960,Local Resident,30-34,2026-05-17,1,Social & Vibrant
+USR_0961,University Student,18-24,2026-02-25,1,Energetic
+USR_0962,Young Professional,30-34,2026-07-06,1,Relaxed
+USR_0963,University Student,18-24,2026-09-15,0,Relaxed
+USR_0964,University Student,18-24,2026-02-27,0,Relaxed
+USR_0965,University Student,18-24,2026-05-03,0,Relaxed
+USR_0966,University Student,25-29,2026-07-07,0,Energetic
+USR_0967,Local Resident,30-34,2026-08-18,1,Social & Vibrant
+USR_0968,University Student,18-24,2026-06-17,1,Social & Vibrant
+USR_0969,Young Professional,30-34,2026-04-24,0,Relaxed
+USR_0970,Young Professional,25-29,2026-09-09,0,Cultural
+USR_0971,Young Professional,30-34,2026-04-17,0,Social & Vibrant
+USR_0972,Tourist,18-24,2026-02-06,0,Energetic
+USR_0973,Local Resident,18-24,2026-04-02,0,Energetic
+USR_0974,University Student,18-24,2026-01-18,0,Relaxed
+USR_0975,University Student,18-24,2026-03-04,0,Social & Vibrant
+USR_0976,University Student,18-24,2026-05-30,0,Relaxed
+USR_0977,Young Professional,25-29,2026-05-19,0,Social & Vibrant
+USR_0978,University Student,18-24,2026-07-05,1,Curious
+USR_0979,Young Professional,30-34,2026-07-04,1,Social & Vibrant
+USR_0980,Young Professional,25-29,2026-07-24,0,Energetic
+USR_0981,University Student,18-24,2026-09-17,0,Social & Vibrant
+USR_0982,Local Resident,18-24,2026-08-02,0,Relaxed
+USR_0983,University Student,18-24,2026-09-13,0,Energetic
+USR_0984,University Student,18-24,2026-05-15,1,Social & Vibrant
+USR_0985,Local Resident,30-34,2026-03-02,0,Relaxed
+USR_0986,Young Professional,35+,2026-11-06,1,Social & Vibrant
+USR_0987,Young Professional,30-34,2026-03-29,0,Relaxed
+USR_0988,Young Professional,30-34,2026-11-20,1,Energetic
+USR_0989,University Student,18-24,2026-07-26,0,Relaxed
+USR_0990,Local Resident,30-34,2026-05-09,0,Curious
+USR_0991,Local Resident,25-29,2026-11-07,0,Energetic
+USR_0992,Young Professional,35+,2026-01-03,0,Relaxed
+USR_0993,University Student,18-24,2026-08-30,0,Social & Vibrant
+USR_0994,Young Professional,30-34,2026-05-01,0,Relaxed
+USR_0995,University Student,18-24,2026-04-12,1,Cultural
+USR_0996,University Student,18-24,2026-02-07,0,Social & Vibrant
+USR_0997,Tourist,25-29,2026-05-13,1,Cultural
+USR_0998,University Student,18-24,2026-07-21,0,Social & Vibrant
+USR_0999,Tourist,25-29,2026-01-21,0,Cultural
+USR_1000,Young Professional,25-29,2026-08-30,0,Social & Vibrant
+USR_1001,University Student,25-29,2026-04-19,0,Cultural
+USR_1002,Young Professional,25-29,2026-10-30,1,Relaxed
+USR_1003,Local Resident,25-29,2026-03-25,0,Social & Vibrant
+USR_1004,Local Resident,18-24,2026-03-24,0,Social & Vibrant
+USR_1005,Local Resident,30-34,2026-10-18,0,Relaxed
+USR_1006,Young Professional,35+,2026-03-10,0,Curious
+USR_1007,Young Professional,25-29,2026-05-09,1,Social & Vibrant
+USR_1008,Local Resident,35+,2026-07-15,1,Social & Vibrant
+USR_1009,University Student,18-24,2026-05-20,1,Energetic
+USR_1010,Young Professional,35+,2026-10-10,1,Relaxed
+USR_1011,University Student,18-24,2026-11-08,0,Relaxed
+USR_1012,Tourist,30-34,2026-08-22,0,Energetic
+USR_1013,Tourist,18-24,2026-01-23,0,Social & Vibrant
+USR_1014,University Student,25-29,2026-06-02,0,Curious
+USR_1015,Local Resident,30-34,2026-10-04,0,Relaxed
+USR_1016,Tourist,25-29,2026-03-02,0,Social & Vibrant
+USR_1017,University Student,18-24,2026-11-15,1,Cultural
+USR_1018,Young Professional,25-29,2026-02-21,1,Energetic
+USR_1019,Tourist,35+,2026-06-02,0,Relaxed
+USR_1020,University Student,18-24,2026-08-25,1,Energetic
+USR_1021,Young Professional,30-34,2026-11-07,1,Social & Vibrant
+USR_1022,University Student,18-24,2026-10-29,0,Relaxed
+USR_1023,Tourist,18-24,2026-02-01,0,Curious
+USR_1024,Tourist,18-24,2026-02-24,0,Social & Vibrant
+USR_1025,Tourist,18-24,2026-02-05,1,Relaxed
+USR_1026,Young Professional,25-29,2026-04-20,1,Cultural
+USR_1027,Local Resident,25-29,2026-06-26,0,Curious
+USR_1028,Local Resident,25-29,2026-11-10,1,Relaxed
+USR_1029,University Student,18-24,2026-10-22,0,Relaxed
+USR_1030,Local Resident,25-29,2026-04-07,1,Energetic
+USR_1031,University Student,18-24,2026-08-01,0,Curious
+USR_1032,Young Professional,25-29,2026-11-13,1,Cultural
+USR_1033,University Student,25-29,2026-05-17,0,Social & Vibrant
+USR_1034,University Student,18-24,2026-01-06,0,Relaxed
+USR_1035,University Student,18-24,2026-04-19,0,Relaxed
+USR_1036,Young Professional,30-34,2026-02-04,1,Cultural
+USR_1037,University Student,25-29,2026-02-08,0,Energetic
+USR_1038,Local Resident,18-24,2026-05-30,0,Energetic
+USR_1039,University Student,18-24,2026-04-28,0,Curious
+USR_1040,University Student,18-24,2026-09-18,0,Social & Vibrant
+USR_1041,Young Professional,30-34,2026-03-28,1,Social & Vibrant
+USR_1042,Local Resident,18-24,2026-03-17,1,Relaxed
+USR_1043,University Student,18-24,2026-11-09,0,Relaxed
+USR_1044,Young Professional,35+,2026-08-02,1,Social & Vibrant
+USR_1045,Tourist,35+,2026-10-12,0,Social & Vibrant
+USR_1046,Young Professional,25-29,2026-08-27,0,Energetic
+USR_1047,University Student,18-24,2026-06-14,0,Cultural
+USR_1048,University Student,18-24,2026-03-28,0,Relaxed
+USR_1049,Local Resident,25-29,2026-05-21,0,Relaxed
+USR_1050,University Student,18-24,2026-06-09,0,Social & Vibrant
+USR_1051,Local Resident,18-24,2026-02-15,0,Cultural
+USR_1052,Young Professional,35+,2026-04-22,0,Cultural
+USR_1053,Tourist,30-34,2026-02-14,1,Energetic
+USR_1054,Local Resident,30-34,2026-09-04,1,Social & Vibrant
+USR_1055,Tourist,35+,2026-04-14,0,Social & Vibrant
+USR_1056,University Student,18-24,2026-03-26,0,Social & Vibrant
+USR_1057,Local Resident,25-29,2026-05-14,0,Energetic
+USR_1058,University Student,18-24,2026-04-18,1,Cultural
+USR_1059,Young Professional,25-29,2026-01-18,1,Cultural
+USR_1060,Young Professional,25-29,2026-04-04,1,Relaxed
+USR_1061,Local Resident,30-34,2026-05-30,0,Cultural
+USR_1062,Tourist,30-34,2026-09-03,0,Curious
+USR_1063,Local Resident,35+,2026-10-16,0,Social & Vibrant
+USR_1064,University Student,18-24,2026-07-28,0,Relaxed
+USR_1065,Young Professional,30-34,2026-05-06,0,Curious
+USR_1066,Local Resident,30-34,2026-08-23,0,Relaxed
+USR_1067,University Student,18-24,2026-05-02,0,Curious
+USR_1068,University Student,18-24,2026-05-18,0,Curious
+USR_1069,University Student,18-24,2026-04-25,0,Energetic
+USR_1070,University Student,18-24,2026-06-11,0,Cultural
+USR_1071,University Student,18-24,2026-07-20,0,Cultural
+USR_1072,University Student,18-24,2026-08-22,0,Energetic
+USR_1073,University Student,18-24,2026-01-28,0,Relaxed
+USR_1074,University Student,18-24,2026-01-11,0,Social & Vibrant
+USR_1075,Tourist,35+,2026-07-25,0,Relaxed
+USR_1076,Young Professional,30-34,2026-06-16,1,Energetic
+USR_1077,University Student,18-24,2026-09-04,1,Social & Vibrant
+USR_1078,Young Professional,25-29,2026-02-16,0,Social & Vibrant
+USR_1079,University Student,18-24,2026-09-03,0,Social & Vibrant
+USR_1080,Tourist,18-24,2026-05-07,1,Energetic
+USR_1081,Local Resident,25-29,2026-05-27,0,Curious
+USR_1082,University Student,18-24,2026-04-28,1,Curious
+USR_1083,University Student,18-24,2026-06-01,0,Relaxed
+USR_1084,Local Resident,18-24,2026-03-13,0,Cultural
+USR_1085,Tourist,18-24,2026-05-17,1,Cultural
+USR_1086,Young Professional,25-29,2026-06-24,1,Relaxed
+USR_1087,Young Professional,35+,2026-10-16,1,Energetic
+USR_1088,University Student,18-24,2026-01-19,0,Social & Vibrant
+USR_1089,Tourist,25-29,2026-07-14,0,Curious
+USR_1090,University Student,18-24,2026-11-26,0,Relaxed
+USR_1091,Tourist,30-34,2026-06-24,0,Relaxed
+USR_1092,Young Professional,25-29,2026-05-21,1,Energetic
+USR_1093,Young Professional,25-29,2026-09-03,0,Relaxed
+USR_1094,Young Professional,25-29,2026-04-03,1,Social & Vibrant
+USR_1095,University Student,18-24,2026-08-27,0,Energetic
+USR_1096,University Student,18-24,2026-07-24,0,Social & Vibrant
+USR_1097,University Student,18-24,2026-02-17,0,Cultural
+USR_1098,University Student,18-24,2026-09-02,1,Relaxed
+USR_1099,Local Resident,18-24,2026-11-16,0,Energetic
+USR_1100,University Student,18-24,2026-11-13,1,Energetic
+USR_1101,University Student,18-24,2026-10-22,1,Relaxed
+USR_1102,Tourist,25-29,2026-05-08,0,Energetic
+USR_1103,Tourist,25-29,2026-10-09,0,Energetic
+USR_1104,Tourist,25-29,2026-01-17,0,Cultural
+USR_1105,Tourist,35+,2026-03-12,1,Cultural
+USR_1106,University Student,18-24,2026-09-26,0,Cultural
+USR_1107,University Student,18-24,2026-11-21,0,Social & Vibrant
+USR_1108,Local Resident,30-34,2026-10-09,0,Relaxed
+USR_1109,Young Professional,25-29,2026-11-01,0,Curious
+USR_1110,University Student,18-24,2026-01-07,0,Relaxed
+USR_1111,Local Resident,25-29,2026-11-10,0,Social & Vibrant
+USR_1112,University Student,18-24,2026-11-01,0,Relaxed
+USR_1113,University Student,18-24,2026-04-13,0,Social & Vibrant
+USR_1114,Young Professional,30-34,2026-11-05,0,Social & Vibrant
+USR_1115,Young Professional,35+,2026-07-12,0,Curious
+USR_1116,Young Professional,25-29,2026-08-29,0,Energetic
+USR_1117,University Student,18-24,2026-03-03,0,Social & Vibrant
+USR_1118,Local Resident,25-29,2026-01-17,0,Curious
+USR_1119,University Student,18-24,2026-06-20,0,Curious
+USR_1120,University Student,18-24,2026-01-25,1,Relaxed
+USR_1121,Tourist,35+,2026-09-08,0,Social & Vibrant
+USR_1122,Tourist,30-34,2026-09-10,0,Cultural
+USR_1123,Local Resident,30-34,2026-07-26,0,Energetic
+USR_1124,Local Resident,25-29,2026-01-29,0,Energetic
+USR_1125,Young Professional,30-34,2026-04-27,0,Curious
+USR_1126,Young Professional,35+,2026-10-09,0,Energetic
+USR_1127,University Student,18-24,2026-05-24,1,Social & Vibrant
+USR_1128,University Student,18-24,2026-01-25,1,Energetic
+USR_1129,University Student,18-24,2026-11-06,0,Relaxed
+USR_1130,University Student,18-24,2026-06-05,0,Cultural
+USR_1131,Local Resident,25-29,2026-03-14,0,Energetic
+USR_1132,Young Professional,25-29,2026-04-30,0,Social & Vibrant
+USR_1133,University Student,18-24,2026-11-08,0,Relaxed
+USR_1134,University Student,18-24,2026-11-17,0,Relaxed
+USR_1135,Young Professional,25-29,2026-04-03,0,Relaxed
+USR_1136,University Student,18-24,2026-03-27,1,Energetic
+USR_1137,Local Resident,25-29,2026-04-28,0,Relaxed
+USR_1138,Young Professional,25-29,2026-08-21,0,Cultural
+USR_1139,Young Professional,25-29,2026-07-18,0,Social & Vibrant
+USR_1140,Young Professional,25-29,2026-07-25,1,Energetic
+USR_1141,Local Resident,30-34,2026-05-27,0,Cultural
+USR_1142,University Student,18-24,2026-09-28,0,Energetic
+USR_1143,Young Professional,25-29,2026-05-19,0,Relaxed
+USR_1144,Young Professional,25-29,2026-06-30,1,Curious
+USR_1145,University Student,25-29,2026-01-30,0,Social & Vibrant
+USR_1146,Local Resident,30-34,2026-02-26,0,Social & Vibrant
+USR_1147,Local Resident,30-34,2026-08-20,0,Relaxed
+USR_1148,Young Professional,25-29,2026-05-26,0,Social & Vibrant
+USR_1149,Local Resident,25-29,2026-02-17,0,Curious
+USR_1150,Local Resident,18-24,2026-07-13,0,Social & Vibrant
+USR_1151,Local Resident,30-34,2026-08-12,0,Cultural
+USR_1152,Local Resident,35+,2026-05-16,0,Cultural
+USR_1153,Young Professional,30-34,2026-01-22,1,Social & Vibrant
+USR_1154,Young Professional,30-34,2026-01-06,0,Energetic
+USR_1155,Young Professional,30-34,2026-07-23,1,Social & Vibrant
+USR_1156,Local Resident,18-24,2026-08-27,0,Relaxed
+USR_1157,University Student,25-29,2026-07-04,1,Social & Vibrant
+USR_1158,Tourist,18-24,2026-10-19,1,Curious
+USR_1159,Local Resident,25-29,2026-08-08,0,Curious
+USR_1160,University Student,18-24,2026-04-26,0,Social & Vibrant
+USR_1161,Local Resident,18-24,2026-11-09,0,Social & Vibrant
+USR_1162,University Student,18-24,2026-02-18,1,Cultural
+USR_1163,University Student,18-24,2026-06-22,0,Social & Vibrant
+USR_1164,Local Resident,25-29,2026-03-23,0,Curious
+USR_1165,University Student,18-24,2026-11-18,0,Energetic
+USR_1166,Local Resident,18-24,2026-02-14,0,Relaxed
+USR_1167,Local Resident,18-24,2026-01-20,0,Cultural
+USR_1168,Young Professional,30-34,2026-08-09,0,Relaxed
+USR_1169,University Student,18-24,2026-05-03,1,Curious
+USR_1170,University Student,18-24,2026-08-22,0,Curious
+USR_1171,Young Professional,30-34,2026-08-09,1,Social & Vibrant
+USR_1172,Tourist,30-34,2026-11-19,0,Social & Vibrant
+USR_1173,Young Professional,30-34,2026-01-03,1,Curious
+USR_1174,University Student,18-24,2026-07-01,0,Curious
+USR_1175,Young Professional,30-34,2026-07-25,1,Social & Vibrant
+USR_1176,Young Professional,25-29,2026-11-16,1,Cultural
+USR_1177,Local Resident,25-29,2026-02-09,0,Relaxed
+USR_1178,University Student,18-24,2026-02-28,0,Social & Vibrant
+USR_1179,Local Resident,25-29,2026-03-03,0,Cultural
+USR_1180,Young Professional,30-34,2026-05-12,1,Social & Vibrant
+USR_1181,Tourist,30-34,2026-03-01,0,Curious
+USR_1182,University Student,18-24,2026-05-02,1,Social & Vibrant
+USR_1183,Young Professional,35+,2026-04-17,1,Energetic
+USR_1184,Tourist,25-29,2026-04-06,0,Social & Vibrant
+USR_1185,University Student,18-24,2026-08-23,1,Energetic
+USR_1186,Tourist,25-29,2026-03-03,1,Energetic
+USR_1187,Young Professional,25-29,2026-09-13,0,Social & Vibrant
+USR_1188,University Student,18-24,2026-02-18,0,Relaxed
+USR_1189,University Student,18-24,2026-06-08,1,Relaxed
+USR_1190,Local Resident,30-34,2026-05-04,0,Social & Vibrant
+USR_1191,University Student,18-24,2026-11-13,0,Cultural
+USR_1192,Young Professional,25-29,2026-07-26,1,Relaxed
+USR_1193,University Student,18-24,2026-02-17,0,Energetic
+USR_1194,Young Professional,25-29,2026-05-16,1,Relaxed
+USR_1195,University Student,25-29,2026-07-20,0,Relaxed
+USR_1196,Local Resident,25-29,2026-09-07,0,Social & Vibrant
+USR_1197,Tourist,18-24,2026-11-10,0,Relaxed
+USR_1198,Tourist,18-24,2026-11-14,0,Relaxed
+USR_1199,Local Resident,30-34,2026-10-22,0,Cultural
+USR_1200,University Student,18-24,2026-11-10,0,Cultural
